@@ -122,12 +122,154 @@ Actually generate the section:
 #+end_src
 
 #+RESULTS: generate
+** 2026-12-14 Emacs news
+:PROPERTIES:
+:EXPORT_ELEVENTY_PERMALINK: /blog/2026/12/2026-12-14-emacs-news/
+:EXPORT_ELEVENTY_FILE_NAME: blog/2026/12/2026-12-14-emacs-news/
+:EXPORT_DATE: 2026-12-14T13:29:11-0500
+:Effort:   0:15
+:END:
+:LOGBOOK:
+CLOCK: [2026-12-14 Mon 13:31]
+:END:
+
+[[https://emacsconf.org/2026][EmacsConf 2026]] was wonderful! I've posted rough cuts of the videos from the Q&A sessions and the live talks, and I'll announce them on the emacsconf-discuss mailing list soon. I want to tweak the audio synchronization before posting them to YouTube and Toobnix.
+
+We'd love to hear your thoughts on the community and LLM [[https://emacsconf.org/2026/discussion/][discussions]], which also happen to be the [[https://www.emacswiki.org/emacs/CarnivalDecember2026][Emacs Carnival topics for December]]. Looking forward to reading your perspectives!
+
+- Emacs 31:
+  - [[https://s.conao3.com/blog/2026/26ed0f][Seven fun new features in Emacs 31, shown in screenshots - Conao3 Notes]]
+- Upcoming events ([[https://emacslife.com/calendar/emacs-calendar.ics][iCal file]], [[https://emacslife.com/calendar/][Org]]):
+  - M-x Research: TBA https://m-x-research.github.io/ Wed Dec 16 0900 America/Vancouver - 1000 America/Chicago - 1100 America/Toronto - 1600 Etc/UTC - 1700 Europe/Berlin - 2130 Asia/Kolkata -- Thu Dec 17 0000 Asia/Singapore
+  - OrgDevMeetup https://bbb.emacsverse.org/rooms/orgdevmeetup Sat Dec 19 0900 America/Vancouver - 1000 America/Chicago - 1100 America/Toronto - 1600 Etc/UTC - 1700 Europe/Berlin - 2130 Asia/Kolkata -- Sun Dec 20 0000 Asia/Singapore
+  - EmacsSF (in person): coffee.el in SF https://www.meetup.com/emacs-sf/events/317815739/ Sat Dec 19 1100 America/Los_Angeles
+  - Emacs APAC: Emacs APAC meetup (virtual) https://emacs-apac.gitlab.io/announcements/ Sat Dec 26 0130 America/Vancouver - 0230 America/Chicago - 0330 America/Toronto - 0830 Etc/UTC - 0930 Europe/Berlin - 1400 Asia/Kolkata - 1630 Asia/Singapore
+- Beginner:
+  - [[https://www.draketo.de/software/emacs-sketchnotes#emacs-sketchnotes-images][Emacs Sketchnotes]] ([[https://rollenspiel.social/@ArneBab/117770335483067803][@ArneBab@rollenspiel.social]])
+- Emacs configuration:
+  - [[https://codeberg.org/johndoeuserr01/hel-kak-emacs][Kakoune mode for Emacs  https://github.com/mawww/kakoune]] ([[https://www.reddit.com/r/emacs/comments/1yhfext/kakoune_mode_for_emacs_httpsgithubcommawwwkakoune/][Reddit]])
+  - [[https://github.com/jamescherti/minimal-emacs.d][minimal-emacs.d - A lightweight Emacs base (init.el and early-init.el) that provides optimized startup and better defaults [Release 1.6.0]​]] ([[https://www.reddit.com/r/emacs/comments/1ygryn9/minimalemacsd_a_lightweight_emacs_base_initel_and/][Reddit]])
+  - [[https://www.reddit.com/r/emacs/comments/1ygxja3/switched_from_a_15yearold_emacs_to_initel_at_51_3/][Switched from a 15-year-old .emacs to init.el at 51, 3 weeks in and startup feels faster]]
+  - [[https://zeniesqis.statichost.page/posts/Code/zelpa/][Zelpa | Zenies Qis]] ([[https://piaille.fr/@Zenie/117770908375774721][@Zenie@piaille.fr]]) - setting up your own package archive
+- Emacs Lisp:
+  - [[https://blog.tjll.net/notes-on-elisp-and-parsing-html/][Notes on Parsing HTML in Emacs Lisp]] ([[https://www.reddit.com/r/emacs/comments/1yg4t0v/notes_on_parsing_html_in_emacs_lisp/][Reddit]])
+  - [[https://occasionallycogent.com/emacs_extension_process/index.html][James Cash: The Emacs Extension Process]] ([[https://irreal.org/blog/?p=14277][Irreal]])
+  - [[https://s.conao3.com/blog/2026/972250][Conao3 Notes: Checklist for Passing MELPA Rules and melpazoid on Your Emacs Package]]
+  - [[https://s.conao3.com/blog/2026/60f065][Conao3 Notes: Benchmarking Romacs ("up to 181x"): Where GNU Emacs (.eln) Is 7.5x Faster, Plus 16.6x and 2x Patches]]
+- Appearance:
+  - [[https://github.com/DevelopmentCool2449/colorful-mode/releases/tag/v1.3.0][colorful-mode v1.3.0 Released]] ([[https://www.reddit.com/r/emacs/comments/1yj9udl/colorfulmode_v130_released/][Reddit]])
+  - [[https://blog.braineo.dev/posts/emacs-font-features-1/][Hacking font features into Emacs part 1]], [[https://blog.braineo.dev/posts/emacs-font-features-2/][part 2]] ([[https://www.reddit.com/r/emacs/comments/1yj4nnr/hacking_font_features_into_emacs/][Reddit]])
+- Navigation:
+  - [[https://fosstodon.org/@aethor/117753884300977425][Tip: use C-x w d (toggle-window-dedicated) to make a window keep showing the same buffer (@aethor@fosstodon.org)]]
+  - [[https://www.youtube.com/watch?v=GblIwVHZ5is][EmacsConf 2026: Hyperbole, My Dear Watson - Charlie Holland]] (21:53)
+  - [[https://emacs.dyerdwelling.family/emacs/20261207110000-emacs--emeld-is-now-on-melpa/][James Dyer: Emeld - directory comparison - now on MELPA]] ([[https://github.com/captainflasmr/emeld][Github]], [[https://www.reddit.com/r/emacs/comments/1yfywn9/emeld_directory_comparison_now_on_melpa/][Reddit]])
+  - [[https://www.youtube.com/watch?v=lQixwjUZMqo][EmacsConf 2026: Local file history possibilities in Emacs - Wouter Groeneveld]] (11:11)
+- TRAMP:
+  - [[https://www.youtube.com/watch?v=KFXgv58slis][GNU Emacs Tramp on Ubuntu 2026 12 12 07 28 54]] (01:15)
+- Writing:
+  - [[https://codeberg.org/xuqi/memorsel][xuqi/memorsel: Work with Memos (note-taking app) from Emacs - Codeberg.org]] ([[https://todon.nl/@celadevra/117772100524052955][@celadevra@todon.nl]])
+  - [[https://www.youtube.com/watch?v=x1DbHEAUjYI][EmacsConf 2026: Hyperbole Koutliner: The Best Autonumbered, Hyperlinking Outliner for Emacs - Bob...]] (16:01)
+- Denote:
+  - [[https://protesilaos.com/codelog/2026-12-12-emacs-denote-sequence-0-4-0/][Protesilaos: Emacs: denote-sequence version 0.4.0]]
+- Org Mode:
+  - [[https://www.youtube.com/watch?v=q-i8WlutJfU][EmacsConf 2026: The Emacs Planning Habits of a Questionably Effective Person: My 40-year journey ...]] (19:21)
+  - [[https://www.youtube.com/watch?v=3tq6VRdcD2Q][My TODOs were everywhere, here's how I fixed it | emacsconf 2026]] (12:51)
+  - [[https://davidjohnbaker.rbind.io/post/2026-12-08-orgflow-2026-makeover/][Orgflow: 2026 Makeover | David John Baker]]
+  - [[https://github.com/kn66/org-capture-dock][org-capture-dock: A tiny, persistent Emacs frame for quick task capture]] ([[https://www.reddit.com/r/emacs/comments/1yj2tlq/orgcapturedock_a_tiny_persistent_emacs_frame_for/][Reddit]])
+  - [[https://www.youtube.com/watch?v=XhwCwrvIPqA][EmacsConf 2026: Close the writing accountability gap with Emacs - Blaine Mooers]] (19:54)
+  - [[https://www.youtube.com/watch?v=dT5s8rxjq-U][EmacsConf 2026: ltx-talk: Accessible presentations with ox-beamer - Pedro A. Aranda and Roger Sch...]] (27:27)
+  - [[https://www.youtube.com/watch?v=lXskc_76Ylo][EmacsConf 2026: Personal task management under stress (with Org mode) - Ihor Radchenko]] (26:21)
+  - [[https://www.youtube.com/watch?v=2bUze5IyNJg][EmacsConf 2026: Plots with ROOTs and SHAPEs: Resilient data visualization with Emacs, Org and gnu...]] (19:59)
+  - [[https://www.youtube.com/watch?v=HK5g9wztkfU][EmacsConf 2026: Org Babel everywhere - George Huebner]] (10:44)
+  - [[https://github.com/berenddeboer/org-gog][org-gog: Google Calendar integration for Org mode using gogcli, with multiple account support]] ([[https://www.reddit.com/r/orgmode/comments/1yk9ia0/orggog_google_calendar_integration_for_org_mode/][Reddit]])
+  - [[https://git.do.rayslava.com/rayslava/git-org-task][rayslava/git-org-task: git-bug with org-mode flavor]] ([[https://mitra.do.rayslava.com/objects/01a274d9-90cf-72c2-8626-7977ce7c1f71][@rayslava@mitra.do.rayslava.com]])
+  - [[https://ray-on-emacs.blogspot.com/2026/12/trying-org-social-again.html][Raymond Zeitler: Trying org-social, Again]]
+- Coding:
+  - [[https://github.com/jjba23/bragi.el][Pretty & useful docstrings for Emacs in several languages and modes: bragi.el]] ([[https://www.reddit.com/r/emacs/comments/1ykr7cv/pretty_useful_docstrings_for_emacs_in_several/][Reddit]])
+  - [[https://github.com/shishimaru/google-colab.el][google-colab.el]] ([[https://www.reddit.com/r/emacs/comments/1yiaf9u/googlecolabel/][Reddit]])
+  - [[https://s.conao3.com/blog/2026/68dcf3][Conao3 Notes: elsmith: an Emacs Lisp LSP server written in Rust]]
+  - [[https://s.conao3.com/blog/2026/092152][Conao3 Notes: Minimal Tree-sitter Setup in Emacs 31]]
+  - [[https://github.com/vidjuheffex/quiver][Introducing Quiver — DrRacket-style semantic arrows for Emacs]] ([[https://www.reddit.com/r/emacs/comments/1yk8d0h/introducing_quiver_drracketstyle_semantic_arrows/][Reddit]])
+- Shells:
+  - [[https://ice.ch3.st/notes/auoel4x49fpb00rk][Easily create multiple terminals (@amy@ice.ch3.st)]]
+- Web:
+  - [[https://rahuljuliato.com/posts/smolnet][Expanding on the Smolnet]] ([[https://www.reddit.com/r/emacs/comments/1yimf82/expanding_on_the_smolnet/][Reddit]])
+- Mail, news, and chat:
+  - [[https://www.youtube.com/watch?v=aefy1MmZUOM][Everyday Emacs - 2026 12 09 - ERC for IRC, ement for Matrix]] (01:55)
+  - [[https://lars.ingebrigtsen.no/2026/12/14/feed-readers-and-chores/][Lars Ingebrigtsen: Feed Readers and Chores]]
+- Multimedia:
+  - [[https://www.youtube.com/watch?v=trmW5HyR2fU][EmacsConf 2026: Emacslisten: Controlling Emacs by voice - Erik Präntare]] (12:54)
+  - [[https://www.youtube.com/watch?v=MEJZoqz6BY4][Lighten Kdenlive work with Emacs and melt (I think)]] (16:20)
+  - [[https://www.youtube.com/watch?v=jolAynsgS5M][Silero voice activity dector controlling MangoWM and Emacs]] (01:05:51)
+  - [[https://emacsconf.org/2026/talks/listen/][EmacsConf 2026, Emacslisten: Controlling Emacs by Voice]] ([[https://www.reddit.com/r/emacs/comments/1ykm5di/emacsconf_2026_emacslisten_controlling_emacs_by/][Reddit]])
+  - [[https://emacsconf.org/2026/talks/canvas/][Emacs Conf 2026: Canvas: A New Foundation for Graphics in Emacs]] ([[https://www.reddit.com/r/emacs/comments/1ykhf9t/emacs_conf_2026_canvas_a_new_foundation_for/][Reddit]], [[https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs][lobste.rs]])
+  - [[https://youtu.be/MEJZoqz6BY4?si=I_WzHjkS836piBmC][In an attempt of making a video, I learnt something new. Editing .kdenlive file and melt. Ugly trick.]]
+  - [[https://github.com/thndrbrrr/earwig][M-x no-typing: Wake-word voice control for Emacs]] ([[https://www.reddit.com/r/emacs/comments/1ygjjq4/mx_notyping_wakeword_voice_control_for_emacs/][Reddit]])
+  - [[https://sachachua.com/blog/2026/12/plugging-cohere-transcribe-2-nano-into-my-sachac-whisper-el-speech-recognition-setup-for-emacs/][Sacha Chua: Plugging Cohere Transcribe 2 Nano into my sachac/whisper.el speech recognition setup for Emacs]]
+- Fun:
+  - [[https://github.com/erikkallman/raven-mode][erikkallman/raven-mode]]: show scroll position via flying raven ([[https://news.ycombinator.com/item?id=50887089][HN]])
+- LLMs:
+  - [[https://protesilaos.com/codelog/2026-12-06-emacs-emacsconf-ai-panel-comments/][Protesilaos: Comments on the EmacsConf 2026 panel on AI]]
+  - [[https://xenodium.com/emacsconf-sharing-thoughts-on-llms-and-free-software][Alvaro Ramirez: Emacsconf: Sharing thoughts on LLMs and Free Software]] ([[https://irreal.org/blog/?p=14281][Irreal]])
+  - [[https://www.call-with.cc/post/the-software-that-wouldnt-exist][The Software That Wouldn't Exist | call-with.cc]] (related to [[https://github.com/vidjuheffex/quiver][Quiver]] above)
+  - [[https://lars.ingebrigtsen.no/2026/12/11/the-future-of-editors/][Lars Ingebrigtsen: The Future of Editors]] and [[https://lars.ingebrigtsen.no/2026/12/13/the-end-of-usecase/][part 2]] ([[https://www.reddit.com/r/emacs/comments/1yjg931/the_future_of_editors/][Reddit]])
+  - [[https://www.youtube.com/watch?v=wgi1XOjBtk4][EmacsConf 2026: Team-oriented AI-activity: Beyond the chatbot -- Towards convivial AI workflow fr...]] (44:55)
+  - [[https://www.reddit.com/r/emacs/comments/1ygzie0/a_text_view_of_the_board_in_rary_and_tokoel/][A text view of the board in rary (and  toko.el) ?]]
+  - [[https://www.blogbyben.com/2026/12/claude-code-in-emacs-three-frustrations.html][Ben Simon: Claude Code in Emacs: Three Frustrations, Three Fixes]]
+- Community:
+  - [[https://www.emacswiki.org/emacs/CarnivalDecember2026][EmacsWiki : CarnivalDecember2026: Community, LLMs]] ([[https://fosstodon.org/@idlip/117756713759753515][@idlip@fosstodon.org]])
+  - [[https://lars.ingebrigtsen.no/2026/12/09/gnus-manual/][Lars Ingebrigtsen: Gnus Manual]]
+  - [[https://www.youtube.com/watch?v=Ey45-S7tSGk][EmacsConf 2026: [Panel] Improving the Emacs Community: Onboarding, Participation, and Growth]] (01:22:50)
+  - [[https://protesilaos.com/codelog/2026-12-14-emacs-emacsconf-community-panel-q-and-a/][Protesilaos: Emacs: the EmacsConf 2026 community panel Q&A recording is available]]
+  - [[https://www.youtube.com/watch?v=SzPc5GIhSmw][Yay Emacs 70: more cramming for EmacsConf]] (02:07:01)
+  - [[https://www.youtube.com/watch?v=6mRWtrF1LTo][Yay Emacs 67: improving EmacsConf hosting/facilitation]] (03:14:08)
+  - [[https://www.youtube.com/watch?v=fMRyKMbGAwo][Yay Emacs 69: cramming for EmacsConf]] (58:09)
+  - [[https://www.youtube.com/watch?v=Qr4C3obb-jg][emacsconf watch party]] (04:43:29)
+- Other:
+  - [[https://box.matto.nl/on-translating-the-elisp-intro.html][On translating the Elisp intro - box.matto.nl]] ([[https://functional.cafe/@mattof/117778097872840063][@mattof@functional.cafe]])
+  - [[https://www.youtube.com/watch?v=ia8w1EmzUCw][EmacsConf 2026: Plain text presentations in GNU Emacs with ffs - Amin Bandali]] (15:08)
+  - [[https://dev.iostream.pl/posts/2026-11-26/][Real Tough Guys Make Backups]] ([[https://irreal.org/blog/?p=14261][Irreal]])
+  - [[https://ray-on-emacs.blogspot.com/2026/12/use-append-next-kill-with-bbdb-snarf.html][Raymond Zeitler: Use append-next-kill With bbdb-snarf-yank]]
+  - [[https://joarvarndt.se/pqc.html][Joar von Arndt: Personally Moving to Post-Quantum Cryptography]]
+  - [[https://pablomurad.com/cozy-emacs-end-of-year/][Pablo Murad: A cozy Emacs for the end of the year]]
+  - [[https://www.shemshak.org/~amin/emacsconf-2026-ffs.html][Amin Bandali: Plain text presentations in GNU Emacs with ffs]]
+  - [[https://www.youtube.com/watch?v=AXcKTIbpf48][Studying an Ancient Language with an Ancient Text Editor]] (20:57)
+  - [[https://www.youtube.com/watch?v=uZDxFEKXlj8][EmacsConf 2026: Emacs as my portable user space across operating platforms - Mohammed Ismail Ansa...]] (11:33)
+  - [[https://www.youtube.com/watch?v=QajYzZ6mmSw][EmacsConf 2026: Emacs as a Window Manager and concurrency - Thomas Koch]] (19:10)
+  - [[https://irreal.org/blog/?p=14279][Irreal: XEmacs: Still Among the Living]]
+  - [[https://www.youtube.com/watch?v=rykX3IF7Dnw][WIP - Emacs for the Commodore 128]] (00:43)
+  - [[https://www.reddit.com/r/emacs/comments/1yj0281/running_gnu_herd_guix_system_under_qemu_using/][Running GNU Herd Guix System under QEMU using console VGA rendering inside of vterm inside of Emacs under Wayland on GNU/Linux Guix System]]
+- Emacs development:
+  - [[https://git.savannah.gnu.org/cgit/emacs.git/commit/etc/NEWS?id=dd82f09ee04603319e87423e408b8ac09151b5e8][Replace tty-defined-color-alist with a terminal parameter]]
+  - [[https://git.savannah.gnu.org/cgit/emacs.git/commit/etc/NEWS?id=6c051a17769ba412d5744f028bb03ac1354d6a94][context-menu-mode: "`" at read-only text invokes context-menu-open]]
+  - [[https://git.savannah.gnu.org/cgit/emacs.git/commit/etc/NEWS?id=1d22596087062e2195050513554359ba16cdf9e3][Indicate whether `sgml-close-tag' closed the element (bug#82343)]]
+  - [[https://git.savannah.gnu.org/cgit/emacs.git/commit/etc/NEWS?id=aed98437f9142e4ebbf5d41ebaec9186e436eca3][Add option to not close optional SGML/HTML tags (bug#82343)]]
+  - [[https://git.savannah.gnu.org/cgit/emacs.git/commit/etc/NEWS?id=dda7cb20f867093f8c8787463169bd351f3e79e0][Update empty and unclose HTML tag lists (bug#82343)]]
+  - [[https://git.savannah.gnu.org/cgit/emacs.git/commit/etc/NEWS?id=b063f1c8c0ee813607d4497979d86b3e61a9fd7f][length< etc now match nthcdr (bug#82363)]]
+  - [[https://git.savannah.gnu.org/cgit/emacs.git/commit/etc/NEWS?id=c7fa0bc32ee057cff25f6e0beb012c5cdfb18c0c][Support temporary messages in 'with-delayed-message']]
+- New packages:
+  - [[package:chirp][chirp]]: Browse X timelines (MELPA)
+  - [[package:denote-data][denote-data]]: In-memory cache for Denote (GNU ELPA)
+  - [[package:emacs-lisp-intro-nl][emacs-lisp-intro-nl]]: ELisp intro manual in NL (GNU ELPA)
+  - [[package:key-game][key-game]]: Create key-based tutorial games (GNU ELPA)
+  - [[package:magit-flow][magit-flow]]: Gitflow commands through Magit (MELPA)
+  - [[package:opencode][opencode]]: Emacs interface to opencode (MELPA)
+
+Links from [[https://www.reddit.com/r/emacs][reddit.com/r/emacs]], [[https://www.reddit.com/r/orgmode][r/orgmode]], [[https://www.reddit.com/r/spacemacs][r/spacemacs]], [[https://mastodon.social/tags/emacs][Mastodon #emacs]], [[https://bsky.app/hashtag/emacs][Bluesky #emacs]], [[https://hn.algolia.com/?query=emacs&sort=byDate&prefix&page=0&dateRange=all&type=story][Hacker News]], [[https://lobste.rs/search?q=emacs&what=stories&order=newest][lobste.rs]], [[https://programming.dev/c/emacs?dataType=Post&page=1&sort=New][programming.dev]], [[https://lemmy.world/c/emacs][lemmy.world]], [[https://lemmy.ml/c/emacs?dataType=Post&page=1&sort=New][lemmy.ml]], [[https://planet.emacslife.com][planet.emacslife.com]], [[https://www.youtube.com/playlist?list=PL4th0AZixyREOtvxDpdxC9oMuX7Ar7Sdt][YouTube]], [[http://git.savannah.gnu.org/cgit/emacs.git/log/etc/NEWS][the Emacs NEWS file]], [[https://emacslife.com/calendar/][Emacs Calendar]], and [[https://lists.gnu.org/archive/html/emacs-devel/2026-12][emacs-devel]]. Thanks to Andrés Ramírez for emacs-devel links. Looking for paragraphs? Check out [[https://www.emacsnews.com/][Timothy's EmacsNews Weekly]]. Do you have an Emacs-related link or announcement? Please e-mail me at [[mailto:sacha@sachachua.com][sacha@sachachua.com]]. Thank you!
+
 ** 2026-12-07 Emacs news
 :PROPERTIES:
 :EXPORT_ELEVENTY_PERMALINK: /blog/2026/12/2026-12-07-emacs-news/
 :EXPORT_ELEVENTY_FILE_NAME: blog/2026/12/2026-12-07-emacs-news/
 :EXPORT_DATE: 2026-12-07T09:13:01-0500
+:EXPORT_MODIFIED: 2026-12-10T08:39:32-0500
 :END:
+
+#+begin_update
+[2026-12-10]: I just realized I totally forgot to mention [[https://emacsconf.org/2026][EmacsConf 2026]] in my own newsletter.
+But y'all have been hearing a lot about that over the past few weeks, right?
+Anyway, it's this weekend! See you there!
+#+end_update
 
 - Upcoming events ([[https://emacslife.com/calendar/emacs-calendar.ics][iCal file]], [[https://emacslife.com/calendar/][Org]]):
   - Emacs.si (in person): Emacs.si meetup #12 2026 (v #živo) https://dogodki.kompot.si/events/148efe99-a8bf-42d6-b613-01ce8a3b5f8e Mon Dec 7 1900 CET
@@ -204,7 +346,7 @@ Actually generate the section:
   - [[https://github.com/smyrgeorge/agent-ui][Agent UI is now its own package: a canvas where coding agents show their work in Emacs, plus dashboards]] ([[https://www.reddit.com/r/emacs/comments/1ye4z0o/agent_ui_is_now_its_own_package_a_canvas_where/][Reddit]])
   - [[https://magnus.therning.org/2026-12-04-emacs-salmagundi,-gptel-setup,-2026-12-04.html][Magnus: Emacs salmagundi, gptel setup, 2026-12-04]]
   - [[https://github.com/hsaliak/emagent][emagent - org native coding agent for emacs]] ([[https://www.reddit.com/r/emacs/comments/1yevh8e/emagent_org_native_coding_agent_for_emacs/][Reddit]])
-  - [[https://i.redd.it/1tr1bj9k7w5i1.gif][toko.el: a prompt board for coding agents, on the new canvas image type (Emacs 32)]] ([[https://www.reddit.com/r/emacs/comments/1ye4cey/tokoel_a_prompt_board_for_coding_agents_on_the/][Reddit]])
+  - [[https://donovan-ratefison.mg/2026/12/05/Whats-behind-the-curtain-of-Toko/][toko.el: a prompt board for coding agents, on the new canvas image type (Emacs 32)]] ([[https://www.reddit.com/r/emacs/comments/1ye4cey/tokoel_a_prompt_board_for_coding_agents_on_the/][Reddit]])
   - [[https://github.com/yibie/superchat/releases/tag/v2.1.0][Superchat 2.1.0: Audited 3 weeks of my own Emacs chat logs, fixed 4 silly memory bugs, recall is 2.9× faster]] ([[https://www.reddit.com/r/emacs/comments/1ycj86n/superchat_210_audited_3_weeks_of_my_own_emacs/][Reddit]])
   - [[https://www.youtube.com/watch?v=o_YtKpU5BTs][Team-oriented AI-activity: Beyond the chatbot -- Towards convivial AI workflow frameworks]] (44:55)
 - Community:
@@ -213,7 +355,7 @@ Actually generate the section:
   - [[http://yummymelon.com/devnull/using-emacs-is-like-playing-gta-vi.html][Charles Choi: Using Emacs is like playing GTA VI]] ([[https://irreal.org/blog/?p=14257][Irreal]])
   - [[https://irreal.org/blog/?p=14253][Irreal: EmacsNews Weekly]] ([[https://irreal.org/blog/?p=14255][Irreal]])
   - [[https://www.youtube.com/watch?v=sbQbodZEHIA][Emacs Central Meetup. December 2026.]] (01:35:07)
-  - [[https://www.heise.de/en/background/Emacs-turns-50-How-the-editor-shaped-the-software-world-11550813.html][Emacs turns 50: How the editor shaped the software world | heise online]] ([[https://mastodon.social/@apfeiffer42/117743943264829408][@apfeiffer42]])
+  - [[https://www.heise.de/en/background/Emacs-turns-50-How-the-editor-shaped-the-software-world-11550813.html][Emacs turns 50: How the editor shaped the software world | heise online]] ([[https://mastodon.social/@apfeiffer42/117743943264829408][@apfeiffer42]], [[https://irreal.org/blog/?p=14271][Irreal]])
     - [[https://www.heise.de/hintergrund/Emacs-wird-50-Wie-der-Texteditor-die-Softwarewelt-praegte-11545601.html][Emacs wird 50: Wie der Texteditor die Softwarewelt prägte | heise online]]- [[https://dev.iostream.pl/posts/2026-12-06/][Copy, Paste and Forget]] ([[https://mastodon.social/@marcin_bielewicz/117741142967619314][@marcin_bielewicz]])
   - [[https://github.com/netsettler/netsettlement][netsettler/netsettlement: A place for bits of history from when the net was still getting settled. · GitHub]] ([[https://oldbytes.space/@amoroso/117716352810807704][@amoroso@oldbytes.space]])
   - [[https://gracefulliberty.com/articles/document-everything/][Document Everything - Anna Liberty]] ([[https://lobste.rs/s/y9vqdq/document_everything][lobste.rs]])
@@ -13542,7 +13684,7 @@ Links from [[https://www.reddit.com/r/emacs][reddit.com/r/emacs]], [[https://www
 - Community:
   - [[https://www.reddit.com/r/emacs/comments/1erw4xl/weekly_tips_tricks_c_thread/][Weekly Tips, Tricks, &c. Thread]]
   - [[https://macadie.info/2024/08/18/2024-08-austin-emacs-meetup/][Eric MacAdie: 2024-08 Austin Emacs Meetup]] - Doom Emacs, input methods, regex, calling commands
-  - [[https://ismailefe.org/blog/why_use_emacs/index.html][İsmail Efe: Why Use Emacs?]] ([[https://www.reddit.com/r/emacs/comments/1ew1evg/blog_why_use_emacs/][Reddit]])
+  - [[https://ismailefe.org/blog/why_use_emacs/index.html][İsmail Efe: Why Use Emacs?]] ([[https://www.reddit.com/r/emacs/comments/1ew1evg/blog_why_use_emacs/][Reddit]], [[https://irreal.org/blog/?p=14266][Irreal]])
   - [[https://taonaw.com/2024/08/18/what-is-or.html][What is or why Emacs? | The Art Of Not Asking Why]] ([[https://www.reddit.com/r/emacs/comments/1ew0vc7/another_attempt_at_explaining_emacs_to_nonemacs/][Reddit]], [[https://irreal.org/blog/?p=12392][Irreal]])
   - [[https://goykhman.ca/gene/blog/2024-08-19-the-compounding-benefits-of-being-an-emacs-user.html][Lifetime benefits of using Emacs]] ([[https://mastodon.social/@genegoykhman/112990792358112568][@genegoykhman@mastodon.social]], [[https://irreal.org/blog/?p=12395][Irreal]])
 - Other:
