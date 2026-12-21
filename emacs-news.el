@@ -420,7 +420,8 @@ Example entry: `(ack (ack \"gnu\" \"2023-09-03\"))`"
                       (pcase (car archive)
                         ("gnu" "GNU ELPA")
                         ("nongnu" "NonGNU ELPA")
-                        ("melpa" "MELPA")))
+                        ("melpa" "MELPA")
+												("zelpa" "ZELPA")))
                     (cadr entry)
                     ", "))
          "")))
@@ -442,6 +443,8 @@ Example entry: `(ack (ack \"gnu\" \"2023-09-03\"))`"
                  ((string= package-source "gnu") "https://elpa.gnu.org/packages/%s.html")
                  ((string= package-source "melpa") "https://melpa.org/#/%s")
                  ((string= package-source "nongnu") "https://elpa.nongnu.org/nongnu/%s.html")
+								 ((string= package-source "zelpa-snapshots")
+									(cdr (assoc :url (package-desc-extras package-info))))
                  (t (error 'unknown-source)))
                 link))
          (desc (or description link)))
@@ -831,7 +834,7 @@ INFO is a plist used as a communication channel."
      ", and "
      (org-link-make-string (concat "https://lists.gnu.org/archive/html/emacs-devel/" (format-time-string "%Y-%m"))
                            "emacs-devel")
-     ". Thanks to Andrés Ramírez for emacs-devel links. Do you have an Emacs-related link or announcement? Please e-mail me at [[mailto:sacha@sachachua.com][sacha@sachachua.com]]. Thank you!")))
+     ". Looking for paragraphs? Check out [[https://www.emacsnews.com/][Timothy's EmacsNews Weekly]]. Thanks to Andrés Ramírez for emacs-devel links. Do you have an Emacs-related link or announcement? Please e-mail me at [[mailto:sacha@sachachua.com][sacha@sachachua.com]]. Thank you!")))
 ;; prepare-news ends here
 
 ;; [[file:emacs-news-code.org::collect-news][collect-news]]
