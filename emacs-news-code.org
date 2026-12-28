@@ -307,8 +307,8 @@ and turn it into:
     "Other"
     "Emacs development"
     "Discussion"
-    "Outside Emacs"
-    "New packages"))
+    "New packages"
+		"Outside Emacs"))
 (defun emacs-news-org-sort-order-headings ()
   (mapcar (lambda (o) (if (stringp o) o (car o))) emacs-news-sort-order))
 (defun emacs-news-sort-list ()
@@ -905,7 +905,7 @@ This is the plain-text version. There's also an HTML version that might be easie
 	(let ((sacha-org-export-warning-regexp nil))
 		(emacs-news-post-as-recent)
 		(let ((html (org-export-as 'html))
-					(text (org-export-as 'sacha-plain-text nil nil t))
+					(text (org-export-as 'emacs-news-plain-text nil nil t))
 					(sacha-org-export-warning-regexp nil)
 					(org-html-toplevel-hlevel 3)
 					(title (org-get-heading)))

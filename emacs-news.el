@@ -212,8 +212,8 @@ AFTER: fullname of a thing for pagination (e.g., 't3_abc123')"
     "Other"
     "Emacs development"
     "Discussion"
-    "Outside Emacs"
-    "New packages"))
+    "New packages"
+		"Outside Emacs"))
 (defun emacs-news-org-sort-order-headings ()
   (mapcar (lambda (o) (if (stringp o) o (car o))) emacs-news-sort-order))
 (defun emacs-news-sort-list ()
